@@ -145,6 +145,7 @@ docker compose down -v
 ## Testing
 
 API requests can be tested using Postman.
+
 [<img src="https://run.pstmn.io/button.svg" alt="Run In Postman" style="width: 128px; height: 32px;">](https://god.gw.postman.com/run-collection/37874119-38a5386f-26e0-461d-b439-8dd5ae8f8021?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D37874119-38a5386f-26e0-461d-b439-8dd5ae8f8021%26entityType%3Dcollection%26workspaceId%3D1e5509ba-7062-4d0d-90ec-ef407f75721e)
 ## Database
 
